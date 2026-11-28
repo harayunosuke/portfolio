@@ -177,7 +177,7 @@
     const i = Math.max(0, WORKS.findIndex((w) => w.id === id));
     const w = WORKS[i];
     const next = WORKS[(i + 1) % WORKS.length];
-    document.title = `${w.title} — ${SITE.name}`;
+    document.title = `${w.title} — ${SITE.nameJa} ${SITE.name}`;
     detail.innerHTML = `
       <div class="detail-head">
         <h1 class="page-title">${w.title}</h1>
