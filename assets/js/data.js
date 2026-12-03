@@ -116,11 +116,15 @@ const WORKS = [
     // 作品ページでトップ写真の次に表示する動画
     clip: { src: "assets/video/shibuya.mp4", poster: "assets/video/shibuya-poster.jpg" },
     text: [
-      "本作品では、2026年10月時点の渋谷駅周辺の航空写真を、Blenderのディスプレイス機能によって画像の明暗に応じた起伏へと変換し、3Dプリントで立体物として出力した。さらに、データ上で立体化された時に貼られていたテクスチャーを物理的な空間でも表現したいと考え、出力した立体物の表面に航空写真をプロジェクターで投影し、テクスチャーを重ねた。",
-      "投影する映像には、1985年まで遡る航空写真も使用している。2026年10月時点の渋谷の形状に過去の航空写真を投影することで、現在の渋谷の造形に、過去の渋谷のテクスチャーが貼り付けられたような感覚が生まれる。",
-      "完璧な街の再現ではなく、画像から立体化されるときのズレ、航空写真のズレによって、生じる陰影は見慣れた渋谷を別の姿に変え、自分が記憶している渋谷との違いを強く意識させる。",
+      "私は普段、大学やアルバイトに向かう時、渋谷駅を利用する。私が利用し始めてから、渋谷駅はずっと工事をしている。ある日を境に外国人も急増した。渋谷のビルに映し出されている広告も日々変わっているように感じる。現在の渋谷の渋谷も1年後には大きく変わっていくだろう。変化する渋谷に対して哀愁を感じ、現在の渋谷の姿を作品としてアーカイブする事にした。",
+      "本作品は、2026年10月時点の渋谷駅周辺の航空写真を、Blenderのディスプレイス機能によって画像の明暗に応じた起伏へと変換し、3Dプリントで立体物として出力した。さらに、データ上で立体化された時に貼られていたテクスチャーを物理的な空間でも表現したいと考え、出力した立体物の表面に航空写真をプロジェクターで投影し、テクスチャーを重ねた。",
+      "投影する映像には、1985年まで遡る航空写真も使用している。",
     ],
-    textEn: [],
+    textEn: [
+      "I usually use Shibuya Station on my way to university and my part-time job. Ever since I started using it, Shibuya Station has been under constant construction. From a certain day onward, the number of foreign visitors also surged. The advertisements displayed on Shibuya's buildings seem to change day by day. The Shibuya of today will likely have changed greatly a year from now. Feeling a sense of nostalgia toward this changing Shibuya, I decided to archive its present form as an artwork.",
+      "In this work, aerial photographs of the area around Shibuya Station as of October 2026 were converted into relief according to the light and dark values of the image using Blender's displace function, and output as a three-dimensional object with a 3D printer. Wanting to express in physical space the texture that had been applied when the image was made three-dimensional as data, I projected aerial photographs onto the surface of the printed object, layering texture over it.",
+      "The projected images also include aerial photographs going back as far as 1985.",
+    ],
   },
   {
     id: "seven-eleven-texture",
