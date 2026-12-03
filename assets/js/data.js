@@ -176,13 +176,14 @@ const WORKS = [
     heroPosition: "right center", // ランプが右側にあるので右基準（スマホの正方形で切れないように）
     images: ["assets/img/wind-1.jpg", "assets/img/wind-2.jpg", "assets/img/wind-3.jpg", "assets/img/wind-4.jpg"],
     text: [
-      "デジタル環境において、アルゴリズムは決定論的な構造に依存しているため、単体では真にランダムな数を生成することはできない。その様な背景において、風は予測困難かつ制御不能な自然現象として、「偶然性」を持つ貴重な存在になり得る。",
-      "風は視覚的には捉え難いが、岩を侵食し、砂に模様を刻み、樹木を揺らすなど、時間を介した造形的な作用を持つ自然の彫刻家と呼べる。",
-      "本作で重要なのは、こうした造形の痕跡を模倣することではなく、「風」そのものを「素材」として扱う視点である。湿度、気温、風速、気圧などの数値化されたデータをアルゴリズムを介して形態生成プロセスに取り込み3Dプリンターを用いて、「風」を静的な素材として再構成している。",
+      "コロナウイルスを経てからなのか、デジタルツールを用いて制作や会話が多くなり、部屋という空間に閉じこもって作業する時間が増えた。ふと、風に吹かれたくなる。長い時間、部屋にいるとそう思うことすらなくなってしまう。家具にすることで、閉ざされた空間であっても、「風」に思いを馳せることができるのではないか。",
+      "デジタル環境が抱える問題として、単体では完全な乱数の生成は理論上不可能であり、アルゴリズムは常に決定論的構造に依存していることが挙げられる。そのような背景において、「風」は予測困難かつ制御不能な自然現象として、「偶然性」を持つ貴重な存在になり得る。本作では、「風」をセンサーを用いて数値化し、プログラムによる造形プロセスに取り込むことで、「風」を素材として再構成している。",
+      "「風」によってできた揺らぎや偶然性のある形が、暮らしの中に存在している。",
     ],
     textEn: [
-      "In a digital environment, algorithms rely on deterministic structures, so they cannot generate truly random numbers on their own. Against this backdrop, wind can become a valuable source of randomness, because it is a natural phenomenon that is hard to predict and impossible to control. Though wind is barely visible, it erodes rock, carves patterns into sand, and sways trees. Over time it gives shape to its surroundings, and in this sense it could be called nature’s sculptor. What matters in this work is not imitating the forms wind leaves behind, but treating wind itself as a material.",
-      "In this work, measured data such as humidity, temperature, wind speed, and atmospheric pressure is fed into the form-generation process through an algorithm. The resulting forms are then 3D printed, reconstituting wind as a static material.",
+      "Perhaps since the coronavirus pandemic, more of my making and conversations have come to rely on digital tools, and I spend more time working shut away in the space of a room. Suddenly, I want to feel the wind. After long hours in a room, even that thought stops coming. By making it into furniture, might we be able to think of the “wind” even within a closed space?",
+      "One problem of the digital environment is that generating truly random numbers on its own is theoretically impossible, and algorithms always depend on deterministic structures. Against this background, “wind,” as an unpredictable and uncontrollable natural phenomenon, can become a valuable source of “chance.” In this work, the wind is quantified using sensors and incorporated into a programmed form-making process, reconstructing “wind” as a material.",
+      "Forms carrying the fluctuations and chance created by the “wind” come to exist within everyday life.",
     ],
   },
   {
