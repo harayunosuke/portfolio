@@ -151,13 +151,14 @@ const WORKS = [
     heroPosition: "left top", // スライドショーで花が切れないよう左上基準に（スマホの正方形でも花が入る）
     images: ["assets/img/sunflower-1.jpg", "assets/img/sunflower-2.jpg", "assets/img/sunflower-3.jpg", "assets/img/sunflower-blender.jpg"],
     text: [
-      "私が「ひまわり」に対して感じた成長に対する違和感を表現している。",
-      "CADなどをはじめとする仮想空間での造形作業は、空間や時間の概念が物質的な現実空間での制作とは大きく異なる。一般的にCAD上に置いたオブジェクトが時間経過や環境変化によって、劣化したり、成長することなく形状とデータが維持される。コマンドZを使えば記録を遡る体験は、時間の可逆性すらも感じさせる。",
-      "成長せず、再現性のある「ひまわり」と成長を行い、一回性を持つ「ひまわり」を観察することで、デジタルの仮想空間と現実空間における時間と場所が与える造形行為の差異が浮かび上がる。",
+      "3Dスキャンによってデータ化されたひまわりを設計ソフトを用いて、加工をしたものを3Dプリンターで出力している。その際、私が「ひまわり」に対して感じた成長に対する違和感を表現している。例えば、花の部分が葉のように生える。茎ではなく、筒状花が伸びていく。花の部分が、茎と同じくらいのサイズで咲いたとしたら。これらの状況を想定しながら、加工を行なっている。",
+      "私が観察において大事にしている事は、対象を目に見えたままを捉えることである。自身の思い込みや偏見によって、見えている状態とは異なるインプットしてしまう事があるからである。この作品は、そうならない為の鍛錬手法の一部である。",
+      "CADなどをはじめとする仮想空間での造形作業は、空間や時間の概念が物質的な現実空間での制作とは大きく異なる。一般的にCAD上に置いたオブジェクトが時間経過や環境変化によって、劣化したり、成長することはない。存在する世界の違いが、私がひまわりに対して持っている偏見を再編する。",
     ],
     textEn: [
-      "This work expresses the sense of dissonance I felt regarding “growth” in relation to “Sunflowers.” Modeling in virtual spaces—such as those created using CAD—involves concepts of space and time that differ significantly from those in the physical, real world. Generally, objects placed in a CAD environment retain their shape and data without deteriorating or growing over time or in response to environmental changes. The experience of using Command Z to rewind the record even gives the impression that time is reversible.",
-      "By observing a “sunflower” that does not grow and is reproducible, alongside a “sunflower” that does grow and is unique to a single instance, the differences in the act of creation brought about by time and place in digital virtual space and the real world come to light.",
+      "A sunflower digitized through 3D scanning is modified using design software and then output with a 3D printer. In doing so, the work expresses the sense of dissonance I felt about the growth of the sunflower. For example, the flower grows out like a leaf. Instead of the stem, the disc florets extend. What if the flower bloomed at about the same size as the stem? I carry out the modifications while imagining situations such as these.",
+      "What I value in observation is grasping the subject exactly as it appears to the eye, because my own assumptions and biases can lead me to take in something different from what is actually visible. This work is part of a method of training to keep that from happening.",
+      "Modeling work in virtual spaces such as CAD differs greatly from making things in physical, real space in its concepts of space and time. Generally, an object placed in CAD does not deteriorate or grow over time or with changes in its environment. This difference between the worlds in which things exist reorganizes the preconceptions I hold about the sunflower.",
     ],
   },
   {
