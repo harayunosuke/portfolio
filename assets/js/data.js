@@ -291,10 +291,12 @@ const WORKS = [
       "assets/img/device001-5.jpg",
     ],
     text: [
-      ...STONE_CONCEPT.ja,
+      "本作品は、石という素材が持っている性質の形状だけが抽出された物にレーザーの光を当てた作品である。",
+      "私は石に対して持っている偏見を3Dスキャンと3Dプリントを用いて再編しようとした。私が石に対して持っていた偏見は石の外側の形しか意識していなかった事である。石を3Dスキャンし、3Dプリントすることで、形状だけが抽出される。そして、それを透明樹脂で出力した。その時、石には内側が存在している事に気づいた。ごく当たり前の事ではあるが、私は石を見るときに内側の存在について考えることがなかった。視覚的に見える外側の情報のみで石を捉えていた。そして、外側の形も元々は内側であることにも気づく。この経験を元に、3Dプリントにより複製された石の外側にレーザーの光をあて、内側の存在に現象を起こしている。石の外側は内側であった事、複製された石には外側の情報しかなく、内側は全くの別物であることを表現している。",
     ],
     textEn: [
-      ...STONE_CONCEPT.en,
+      "This work shines laser light onto an object in which only the form, one of the properties of the material of stone, has been extracted.",
+      "Using 3D scanning and 3D printing, I tried to reorganize a preconception I held about stone: that I had only ever been aware of its outer form. By 3D scanning a stone and 3D printing it, only its form is extracted. I then printed it in transparent resin. At that moment, I realized that a stone has an inside. It is an obvious fact, yet when looking at stone I had never thought about the existence of its interior. I had grasped stone only through the visible information of its exterior. I also came to realize that the outer form was itself originally an inside. Based on this experience, I shine laser light onto the exterior of a stone replicated by 3D printing, causing a phenomenon to occur within its interior. The work expresses that the outside of a stone was once its inside, and that a replicated stone holds only the information of its exterior, while its interior is something entirely different.",
     ],
   },
   {
