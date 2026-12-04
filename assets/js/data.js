@@ -91,9 +91,15 @@ const HERO = [
 const STONE_CONCEPT = {
   ja: [
     "本作品は、石という素材に対する認識の偏見を3Dスキャンと3Dプリントによって再編している。私が石に対して持っていた偏見は石の外側の形しか意識していなかった事である。石を3Dスキャンし、3Dプリントすることで、形状だけが抽出される。そして、それを透明樹脂で出力した。その時、石には内側が存在している事に気づいた。ごく当たり前の事ではあるが、私は石を見るときに内側の存在について考えることがなかった。視覚的に見える外側の情報のみで石を捉えていた。そして、石について考えていく中で、外側の形も元々は内側であることにも気づく。内側を見るために割ったとき、元々内側であった場所は新しい外側になる。この経験を元に、3Dプリントにより複製された石の外側にレーザーの光をあて、内側の存在に現象を起こしている。プリントする材料を透明にすることで、石の表面的な形状に光を当てた時、石の内側の空間に光の現象が現れる。この表現は、石の外側は内側であった事、複製された石には外側の情報しかなく、内側は全くの別物であることを表現している。",
+    "2025年8月に宮城県南部の阿武隈山系北端に位置する標高300mほどにある【大蔵山スタジオ株式会社】を訪問し、フィールドワークを行った。",
+    "伊達冠石はイサム・ノグチの彫刻に使用されている。イサム・ノグチは石を単なる素材としてではなく、自然が生み出した形そのものに彫刻的な価値を持つ存在として捉えていた。",
+    "実際に大蔵山の伊達冠石を目の当たりにしたとき、イサム・ノグチに共感した。こうした経験が、伊達冠石の形そのものを維持したまま作品を作ることになった。",
   ],
   en: [
     "This work uses 3D scanning and 3D printing to reorganize a biased perception of the material of stone. The preconception I held about stone was that I had only ever been aware of its outer form. By 3D scanning a stone and 3D printing it, only its form is extracted. I then printed it in transparent resin. At that moment, I realized that a stone has an inside. It is an obvious fact, yet when looking at stone I had never thought about the existence of its interior. I had grasped stone only through the visible information of its exterior. As I continued to think about stone, I also came to realize that the outer form was itself originally an inside. When a stone is split open to see its interior, what was once inside becomes a new outside. Based on this experience, I shine laser light onto the exterior of a stone replicated by 3D printing, causing a phenomenon to occur within its interior. Because the printing material is transparent, when light strikes the stone's surface form, a phenomenon of light appears in the space inside the stone. This expression conveys that the outside of a stone was once its inside, and that a replicated stone holds only the information of its exterior, while its interior is something entirely different.",
+    "In August 2025, I conducted fieldwork at Okurayama Studio Co., Ltd., located at an elevation of about 300 m at the northern end of the Abukuma Mountains in southern Miyagi Prefecture.",
+    "Date Kanmuri stone has been used in the sculptures of Isamu Noguchi. Noguchi regarded stone not merely as a material, but as something whose naturally formed shape itself holds sculptural value.",
+    "When I actually saw the Date Kanmuri stone at Mount Okurayama with my own eyes, I felt a deep affinity with Noguchi. This experience led me to create works that preserve the form of the Date Kanmuri stone itself.",
   ],
 };
 
